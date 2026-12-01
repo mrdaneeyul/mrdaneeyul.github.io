@@ -19,7 +19,9 @@
     {%- else -%}
       {%- assign full_title = site.title -%}
     {%- endif -%}
-    {%- assign social_image = page.image | default: '/Images/logo_banner.png' | absolute_url -%}
+    {%- comment -%} The default is the 1200x630 card (the banner at 7x, nearest), never the
+        160x64 banner: previewers upscale a small image with smoothing and the pixel art blurs. {%- endcomment -%}
+    {%- assign social_image = page.image | default: '/Images/logo_banner_open_graph.png' | absolute_url -%}
 
     <!-- Facebook Meta Tags -->
     <meta property="og:url" content="{{ page.url | absolute_url }}">
@@ -27,6 +29,11 @@
     <meta property="og:title" content="{{ page_title }}">
     <meta property="og:description" content="{{ page_description }}">
     <meta property="og:image" content="{{ social_image }}">
+    {%- unless page.image %}
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Studio Spacefarer logo">
+    {%- endunless %}
 
     <!-- Twitter Meta Tags -->
     <meta name="twitter:card" content="summary_large_image">
