@@ -1,7 +1,7 @@
 ---
 title: "A delay, but..."
 date: 2026-12-15 00:00:00 -0600
-tags: ["indie game", "pixel art", "gamedev", "protodungeon", "studio spacefarer"]
+tags: ["indie game", "pixel art", "gamedev", "protodungeon"]
 image: "/Images/devlog/2026-12-15-delay-and-playtest.png"
 alt: "A delay, but..."
 ---
