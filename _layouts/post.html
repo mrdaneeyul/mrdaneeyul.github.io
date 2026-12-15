@@ -5,6 +5,9 @@ layout: default
     <p class="devlogBackLink"><a href="{{ '/devlog/' | relative_url }}">&larr; All devlog posts</a></p>
 
     <h1>{{ page.title }}</h1>
+    {%- if page.subtitle %}
+    <p class="devlogSubtitle" style="font-size:1.25em;opacity:.85;margin-top:-.3em">{{ page.subtitle }}</p>
+    {%- endif %}
 
     <p class="devlogDate">
         <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>
@@ -59,7 +62,7 @@ layout: default
     {%- endif %}
 </div>
 
-{%- assign ld_description = page.description | default: page.excerpt | strip_html | strip_newlines | strip | truncate: 200 %}
+{%- assign ld_description = page.description | default: page.subtitle | default: page.excerpt | strip_html | strip_newlines | strip | truncate: 200 %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
