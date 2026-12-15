@@ -1,0 +1,47 @@
+---
+layout: default
+title: PosterChild privacy policy
+description: What PosterChild, Studio Spacefarer's own posting tool, does with your information.
+---
+{%- capture policy -%}
+# PosterChild: privacy policy
+
+*Last updated 15 December 2026.*
+
+PosterChild is a small tool Studio Spacefarer made for itself. It runs on our own
+computers and posts our game updates to our own accounts. It isn't offered to anyone
+else, and no one else signs in to it.
+
+## What it does with Google and YouTube
+
+When we connect our YouTube channel, PosterChild asks Google for one permission:
+uploading videos (`youtube.upload`). It uses it only to upload the videos we choose
+to our own channel. It doesn't read, change or delete anything else on YouTube or in
+the Google account.
+
+## What it keeps
+
+- The sign-in token Google gives it, stored encrypted on the computer it runs on.
+- A log of what was posted where, on the same computer.
+
+Nothing is sent to Studio Spacefarer or to anyone else, and there's no server,
+analytics or advertising.
+
+## Removing access
+
+Access can be removed at any time from the Google account's
+[third-party connections](https://myaccount.google.com/connections) page.
+
+## Questions
+
+Write to **admin@studiospacefarer.com**.
+
+## Changes
+
+We'll update this page, and its date, when anything here changes.
+{%- endcapture -%}
+<div class="devlogPost contentContainer">
+    <div class="devlogBody">
+        {{ policy | markdownify }}
+    </div>
+</div>
